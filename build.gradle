@@ -2,9 +2,9 @@ import org.gradle.api.tasks.testing.logging.TestExceptionFormat
 
 plugins {
 	id "groovy"
-	id("io.micronaut.application") version "5.0.1"
+	id("io.micronaut.application") version "5.1.0"
 	id("com.gradleup.shadow") version "9.4.1"
-	id("io.micronaut.aot") version "5.0.1"
+	id("io.micronaut.aot") version "5.1.0"
 }
 
 version = "0.1"
@@ -28,12 +28,12 @@ dependencies {
 	runtimeOnly "ch.qos.logback:logback-classic"
 	runtimeOnly "org.yaml:snakeyaml"
 	testImplementation "io.micronaut:micronaut-http-client"
-	aotPlugins platform("io.micronaut.platform:micronaut-platform:4.8.2")
+	aotPlugins platform("io.micronaut.platform:micronaut-platform:5.2.8")
 	aotPlugins "io.micronaut.security:micronaut-security-aot"
 	annotationProcessor "io.micronaut.openapi:micronaut-openapi"
 
 	implementation group: 'com.oracle.nosql.sdk', name: 'nosqldriver', version: '5.4.14'
-	implementation group: 'io.micronaut.oraclecloud', name: 'micronaut-oraclecloud-common', version: '4.0.0'
+	implementation group: 'io.micronaut.oraclecloud', name: 'micronaut-oraclecloud-common', version: '6.1.3'
 
 	implementation "io.micronaut.validation:micronaut-validation"
 

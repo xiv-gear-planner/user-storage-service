@@ -20,7 +20,7 @@ micronaut:
       - pattern: /swagger-ui/**
         access:
           - isAnonymous()
-          -
+
     token:
       jwt:
         signatures:
@@ -37,6 +37,12 @@ micronaut:
     host: 0.0.0.0
     cors:
       enabled: true
+      configurations:
+        web:
+          allowed-origins:
+            - https://xivgear.app
+          allowed-origins-regex: '^https://[a-z0-9-]+\.xivgear\.app$'
+          allow-credentials: true
   openapi:
     enabled: true
   swagger:
